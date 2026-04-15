@@ -1,18 +1,5 @@
 {
-  "C_Cpp.intelliSenseEngine": "default",
-  "idf.openOcdConfigs": [
-    "board/esp32c3-builtin.cfg"
-  ],
-  "idf.portWin": "COM3",
-  "idf.currentSetup": "C:\\esp\\v6.0\\esp-idf",
-  "idf.customExtraVars": {
-    "IDF_TARGET": "esp32c3"
-  },
-  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
-  "clangd.arguments": [
-    "--background-index",
-    "--query-driver=**",
-    "--compile-commands-dir=c:\\Users\\ITA\\ESP32-C3\\build"
-  ],
-  "idf.flashType": "UART"
+    "idf.currentSetup": "C:\\esp\\v6.0\\esp-idf",
+    "idf.flashType": "UART",
+    "idf.portWin": "COM3"
 }
